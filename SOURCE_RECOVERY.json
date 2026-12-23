@@ -1,0 +1,656 @@
+{
+  "product": "HeyClicky",
+  "version": "1.1.3",
+  "installed_root": "C:\\Users\\Pc\\AppData\\Local\\HeyClickyApp\\current",
+  "recovery_root": "G:\\ig-growth\\recovery\\HeyClicky-1.1.3",
+  "user_statement": "User states they own this application and authorizes source recovery.",
+  "assembly": "HeyClicky.dll",
+  "main_assembly_sha256": "48a17686c97d57a1cb2fb3f20594553fb950119744e13c2105ee3978a0283f2c",
+  "managed_assemblies": [
+    {
+      "name": "HeyClicky.Agents.dll",
+      "bytes": 1989952,
+      "sha256": "fd8ce667202a576b1ee08d2938c42b88c3edb13eb9cc9eaac5f98103b1e4505e"
+    },
+    {
+      "name": "HeyClicky.Contracts.dll",
+      "bytes": 294208,
+      "sha256": "b084d807a57b7cf23ad49b0754c953652a6bf103feac1445f97ecfedb2ae896f"
+    },
+    {
+      "name": "HeyClicky.Core.dll",
+      "bytes": 7249216,
+      "sha256": "7c53e313bc1d39c20ce8d60bb8d6edd6f988a3dd04c01f94626fcf5df5c957b3"
+    },
+    {
+      "name": "HeyClicky.dll",
+      "bytes": 10599744,
+      "sha256": "48a17686c97d57a1cb2fb3f20594553fb950119744e13c2105ee3978a0283f2c"
+    },
+    {
+      "name": "HeyClicky.Drawing.dll",
+      "bytes": 1465664,
+      "sha256": "21c2de0f441ec58b564984655274ee983514ce4cb14d59b914fbf038025cd752"
+    },
+    {
+      "name": "HeyClicky.Drawing3D.dll",
+      "bytes": 798016,
+      "sha256": "28c1f3b24eeba80c9705351de8e137c74c843d956dd5ac8f40f18a9f7865b560"
+    },
+    {
+      "name": "HeyClicky.Platform.dll",
+      "bytes": 1477952,
+      "sha256": "26c9e0680d6f15464e9c541e05834bc8da3e396da616476724e59e50d893e44d"
+    }
+  ],
+  "native_executables": [
+    {
+      "path": "ClickyBrowserHost\\ClickyBrowserHost.exe",
+      "bytes": 4668224,
+      "sha256": "a4f85c53fd5c82957302d90a4ae9801defe3f80418915bc8c35f13f99518ce0a"
+    },
+    {
+      "path": "HarnessRuntime\\clicky-harness.exe",
+      "bytes": 86643520,
+      "sha256": "d7bbbf4c400096acf6b6596f9e20b81e1087601c0cc492fafb76d5855da3b4b3"
+    },
+    {
+      "path": "RestartAgent.exe",
+      "bytes": 77624,
+      "sha256": "c0d146fa48dbb765df0829ab9578fa81d3c3d9e694c5f0872172c0718e489a4b"
+    },
+    {
+      "path": "HeyClicky.exe",
+      "bytes": 436032,
+      "sha256": "0e5cb6eecff04f1b03d6985d30f268ae46eb7d778f7655734e278021491f37a1"
+    }
+  ],
+  "browser_extension_sha256": "bec142d5342fc398241483f503c5d5abc9ebae42f1900ea84074f72158159784",
+  "tools": {
+    "rea": "metadata and static application graph",
+    "ilspycmd": "9.1.0.7988",
+    "ghidra": "12.1.4",
+    "temurin": "25.0.4.1+1"
+  },
+  "evidence": {
+    "managed_summary": "ev_c3c447535d1f8768b5fba45c66266e4f50d2ec5abc7f69474534aa5dac0d4c4a",
+    "managed_members_resource_limit": "ev_255d8b8156be444d0d0da512e81768db6e30adf5ed4d1f8e2a666bec314c6100",
+    "browser_extension": "ev_ba98d0dec62a7493794448a1032baadde98492aa56dddd05d21894ca0b03f4d6",
+    "browser_host_metadata": "ev_2693521fff9a3764f37af79d0bd8281a761b6ff4f64dd389866b9a96d5cd98bd",
+    "harness_rust_metadata": "ev_b0427325b5859868f7eef8e7c9f7ad86f3b7f8fa17a3e25de74c54b2b2aa4b38",
+    "harness_go_metadata": "ev_6aced5cb72cc1119f4019fef19dd2a9a98dc83291bb80ad03bf48ee407b887b7"
+  },
+  "license_scope": "MIT applies only to recovered first-party source; third-party components retain their own licensing.",
+  "build_check": {
+    "sdk": "9.0.319",
+    "project": "managed/HeyClicky/HeyClicky.csproj",
+    "result": "succeeded from the recovered source project graph after restore and clean",
+    "errors": 0,
+    "warnings": 5692,
+    "log": "build-final-9.0.319.log",
+    "clean_log": "clean-final-9.0.319.log",
+    "supporting_projects": {
+      "HeyClicky.Contracts": {
+        "result": "succeeded",
+        "errors": 0
+      },
+      "HeyClicky.Core": {
+        "result": "succeeded",
+        "errors": 0,
+        "log": "build-HeyClicky.Core.log"
+      },
+      "HeyClicky.Agents": {
+        "result": "succeeded",
+        "errors": 0,
+        "log": "build-HeyClicky.Agents.log"
+      },
+      "HeyClicky.Drawing": {
+        "result": "succeeded",
+        "errors": 0,
+        "log": "build-HeyClicky.Drawing.log"
+      },
+      "HeyClicky.Drawing3D": {
+        "result": "succeeded",
+        "errors": 0,
+        "log": "build-HeyClicky.Drawing3D.log"
+      },
+      "HeyClicky.Platform": {
+        "result": "succeeded",
+        "errors": 0,
+        "log": "build-HeyClicky.Platform.log"
+      }
+    },
+    "runtime_behavior": "Standalone apphost crashes during WinUI activation. The reconstructed apphost plus seven rebuilt managed assemblies reached responsive UI startup when overlaid onto a temporary copy of the installed deployment package; overlay startup timed out later. See standalone and matched-package smoke records.",
+    "restore": {
+      "result": "succeeded",
+      "log": "restore-HeyClicky.log"
+    },
+    "warnings_full_clean_build": 5692,
+    "latest_recheck": {
+      "sdk": "9.0.319",
+      "project": "managed/HeyClicky/HeyClicky.csproj",
+      "result": "succeeded",
+      "command": "dotnet build -c Release --no-restore",
+      "errors": 0,
+      "warnings": 5692,
+      "log": "build-final-9.0.319.log",
+      "sdk_install": "toolchain/dotnet-9.0.319",
+      "toolchain_source": "Microsoft-signed dotnet-install.ps1; local non-admin SDK installation"
+    },
+    "solution_build": {
+      "sdk": "9.0.319",
+      "solution": "HeyClicky-Recovered.sln",
+      "script": "Build-Recovery.ps1",
+      "result": "succeeded",
+      "errors": 0,
+      "warnings": 5692,
+      "log": "build-final-9.0.319.log",
+      "clean_build": true,
+      "project_count": 10,
+      "managed_project_count": 8,
+      "verification_project_count": 2,
+      "clean_log": "clean-final-9.0.319.log"
+    },
+    "generated_executable": {
+      "path": "managed/HeyClicky/bin/Release/netcoreapp9.0/HeyClicky.exe",
+      "sha256": "6D39CD497F24104C0661DBC7C650BF736413D7015458F0D282A9CBDD33D5B748",
+      "authenticode": "NotSigned",
+      "note": "Rebuilt apphost, distinct from the vendor-signed installed HeyClicky.exe."
+    },
+    "windows_app_runtime_support": {
+      "files": [
+        "Microsoft.WindowsAppRuntime.dll",
+        "Microsoft.WindowsAppRuntime.pri",
+        "Microsoft.WindowsAppRuntime.Bootstrap.dll",
+        "Microsoft.WindowsAppRuntime.Bootstrap.Net.dll",
+        "HeyClicky.pri",
+        "HeyClicky.Drawing.pri",
+        "Microsoft.UI.pri",
+        "Microsoft.UI.Xaml.Controls.pri",
+        "Microsoft.Windows.Workloads.pri",
+        "CoreMessagingXP.dll",
+        "marshal.dll",
+        "Microsoft.Internal.FrameworkUdk.dll",
+        "Microsoft.UI.Composition.OSSupport.dll",
+        "Microsoft.UI.Windowing.Core.dll",
+        "Microsoft.UI.Windowing.dll",
+        "Microsoft.UI.Input.dll",
+        "Microsoft.UI.dll",
+        "Microsoft.UI.Xaml.Controls.dll",
+        "Microsoft.UI.Xaml.Internal.dll",
+        "Microsoft.UI.Xaml.Phone.dll",
+        "Microsoft.ui.xaml.dll",
+        "Microsoft.ui.xaml.resources.19h1.dll",
+        "Microsoft.ui.xaml.resources.common.dll",
+        "DWriteCore.dll",
+        "Microsoft.DirectManipulation.dll"
+      ],
+      "source": "reference-binaries (local installed artifact copy)",
+      "runtime_activation": "Not yet verified; see runtime_smoke_test."
+    }
+  },
+  "rea_evidence_bundle": "evidence/rea-evidence.json",
+  "managed_comparisons": {
+    "AgentService": {
+      "evidence_id": "ev_ce207777910199b55b66bafdafc064ee3a25d755436375a135278c4a505e4295",
+      "summary": {
+        "unchanged": 21,
+        "changed": 85,
+        "added": 263,
+        "removed": 263,
+        "unknown": 1
+      },
+      "ambiguity": "One pair of constructor lambdas is structurally ambiguous; REA did not guess the token mapping."
+    },
+    "RoutineScheduler": {
+      "evidence_id": "ev_ef798b1e69ead0fa3e238a3434c223518d96671bdd423174d894a0e8ea914a1d",
+      "summary": {
+        "unchanged": 7,
+        "changed": 18,
+        "added": 46,
+        "removed": 46,
+        "unknown": 0
+      }
+    }
+  },
+  "extension_copy_validation": {
+    "installed_version": "0.6.3",
+    "files_compared": 21,
+    "all_sha256_match": true,
+    "source": "resources/ClickyBrowserExtension",
+    "installed": "C:/Users/Pc/AppData/Local/HeyClickyApp/current/ClickyBrowserExtension"
+  },
+  "installed_assemblies_unchanged": true,
+  "browser_extension_smoke_tests": {
+    "path": "verification/browser-bridge.test.mjs",
+    "command": "node --test recovery/HeyClicky-1.1.3/verification/browser-bridge.test.mjs",
+    "result": "passed",
+    "passed": 5,
+    "failed": 0,
+    "coverage": "Mocked Chrome API path tests for scroll up/down, invalid direction handling, and DOM-backed fill. Not a live Chrome runtime test.",
+    "last_run": "passed"
+  },
+  "browser_permission_error_investigation": {
+    "user_reported_error": "Cannot access contents of URL; extension manifest must request permission to access this host.",
+    "manifest_host_permissions_present": false,
+    "scripting_permission_present": false,
+    "extension_calls_chrome_scripting_executeScript": false,
+    "identified_root_cause": false,
+    "status": "unresolved because Windows UI capture could not initialize"
+  },
+  "runtime_observation": {
+    "installed_app_process": "HeyClicky.exe",
+    "pid": 2520,
+    "window_title": "HeyClicky Agents",
+    "responding": true,
+    "native_bridge_listening": true,
+    "browser_preference_enabled": true,
+    "browser_has_connected_previously": true,
+    "last_recorded_chrome_connected": "2026-10-25 07:43:29",
+    "method": "Read-only process, local listener, preference and application-log inspection",
+    "live_browser_action_verified": false,
+    "windows_ui_capture": "Unavailable: computer-use helper failed to initialize",
+    "native_host_processes": 2,
+    "established_loopback_connections": 2,
+    "current_detail": "Two ClickyBrowserHost processes had established loopback TCP connections to the responsive HeyClicky process; host-to-app connectivity is observed, but a page-read/scroll result is not."
+  },
+  "native_boundary_parity": {
+    "app": {
+      "installed": 172,
+      "rebuilt": 172,
+      "matching": true,
+      "evidenceInstalled": "ev_8d7d08f7e5732727c2650ba9db518e5adbc05ae8150b0804916baee76b95efcf",
+      "evidenceRebuilt": "ev_541f9ea2a15ffd5bcbee8aba62dfc1aa1ebb9264b28b30a0bbbc9147b122c785"
+    },
+    "agents": {
+      "installed": 10,
+      "rebuilt": 10,
+      "matching": true,
+      "evidenceInstalled": "ev_f55ca693769094d177f62372185e5ef61ef6b74f5ad4b5e0b49cdebf87d37d3f",
+      "evidenceRebuilt": "ev_98d50b7983a9456b044ab267e71f96ba5146486f7a9c8a15af7a44b38f8b9225"
+    },
+    "comparison": "P/Invoke declaration tuples match within the inspected metadata inputs. This does not establish native implementation parity.",
+    "installed_ready_to_run": true,
+    "rebuilt_il_only": true
+  },
+  "browser_bridge_comparison": {
+    "type": "HeyClicky.Core.Browser.ClickyBrowserBridge",
+    "installedEvidence": "ev_05eb6c5db93431f03b27e14916135842077e2406261ad341229628640146816e",
+    "rebuiltEvidence": "ev_a94ac17b9f4ef8072b12cb2c5421535757a293b3ccdb2a77ebaee853d89fa813",
+    "comparisonEvidence": "ev_1a08e6a1e76641442dcd27a3fe70a6aa0358e65ac1d04302f76401613dff6391",
+    "installedMethods": 110,
+    "rebuiltMethods": 110,
+    "summary": {
+      "unchanged": 28,
+      "changed": 49,
+      "added": 98,
+      "removed": 98,
+      "unknown": 0
+    },
+    "interpretation": "Method names are present on both sides. Added/removed counts are inflated by build-local signature token operands; changed IL remains a parity gap."
+  },
+  "toolchain": {
+    "sdk": "9.0.319",
+    "path": "toolchain/dotnet-9.0.319",
+    "install": "local non-admin install",
+    "installer": "toolchain/dotnet-install.ps1",
+    "installer_signature": "Microsoft Corporation verified",
+    "installer_sha256": "E8B873E18A81E5C4CD8AB69D84DAC8FEAD291D50B3C44633CD7FDDAD709A13D6",
+    "install_log": "toolchain/install-dotnet-9.0.319.log"
+  },
+  "rea_evidence_export": {
+    "path": "evidence/rea-evidence.json",
+    "records": 43,
+    "unknowns": 1,
+    "bytes": 91810170,
+    "updated": "2026-10-25"
+  },
+  "routine_scheduler_checks": {
+    "path": "verification/RoutineSchedulerChecks",
+    "command": "toolchain/dotnet-9.0.319/dotnet.exe run --project verification/RoutineSchedulerChecks/RoutineSchedulerChecks.csproj -c Release",
+    "result": "passed",
+    "passed": 5,
+    "failed": 0,
+    "coverage": [
+      "minimum cadence clamp",
+      "multi-day next-run calculation",
+      "pause after three retryable failures",
+      "24-hour message-limit backoff",
+      "routine scheduler persistence, reload, edit, pause/resume, fake-host run-now dispatch, and delete"
+    ],
+    "limitations": "The scheduler integration sequence uses a fake IRoutineHost and local temporary JSON storage; it validates scheduler persistence and dispatch routing, but not live agent service, timer cadence, UI, or full app integration. Browser and native components remain separately limited to mock tests."
+  },
+  "browser_extract_chrome_smoke": {
+    "evidence": "evidence/chrome-extract-smoke.json",
+    "result": "passed",
+    "browser": "Chrome 155.0.0.0 on Windows x64",
+    "checks": 5,
+    "limitations": "The recovered extraction function was evaluated directly against a local page fixture; this does not test the HeyClicky extension/native-host/app command route or agent tool selection."
+  },
+  "rea_extension_static_analysis": {
+    "path": "evidence/rea-clicky-extension-analysis.json",
+    "cli_version": "6.5.0",
+    "evidence_id": "ev_722af90b8932352400b5834b4713e120317becc321c7cd4b69d2dad59fa69aa5",
+    "root_artifact_sha256": "bec142d5342fc398241483f503c5d5abc9ebae42f1900ea84074f72158159784",
+    "files_inventoried": 9,
+    "javascript_files_parsed": 6,
+    "parse_failures": 0,
+    "application_graph_nodes": 33,
+    "application_graph_edges": 46,
+    "semantic_graph_nodes": 13086,
+    "semantic_graph_relations": 10395,
+    "unknowns": 4600,
+    "coverage": "unknown",
+    "limitations": "Static syntax-derived relationships only; graph coverage is incomplete and runtime registration, reachability, and enforcement are unproven."
+  },
+  "native_host_recovery": {
+    "artifact": "native-binaries/ClickyBrowserHost.exe",
+    "sha256": "a4f85c53fd5c82957302d90a4ae9801defe3f80418915bc8c35f13f99518ce0a",
+    "observed_target_framework": "net9.0-windows10.0.22621.0",
+    "matching_pdb_in_installed_app_or_recovery_tree": false,
+    "cli_metadata_present": false,
+    "embedded_pdb_path": "C:\\Users\\niles\\Documents\\projects\\heyclicky\\windows\\src\\HeyClicky.BrowserHost\\bin\\x64\\Release\\net9.0-windows10.0.22621.0\\win-x64\\native\\ClickyBrowserHost.pdb",
+    "matching_pdb_in_expected_path_or_searched_user_recovery_roots": false,
+    "source_status": "buildable protocol reconstruction added; original NativeAOT implementation remains unrecovered",
+    "current_rea_provider_status": {
+      "ghidra": "12.1.4 installed under toolchain/ghidra-12.1.4 with Temurin 25; active REA MCP worker still needs reconnect to observe GHIDRA_INSTALL_DIR",
+      "hopper": "unsupported on Windows",
+      "ida": "not configured"
+    },
+    "ghidra_toolchain": {
+      "ghidra_version": "12.1.4",
+      "ghidra_install": "toolchain/ghidra-12.1.4/ghidra_12.1.4_PUBLIC",
+      "ghidra_sha256": "ddac49f903da9d5bac833e5cc79395098b9c33cfd3279be5f31bd00387d2d4db",
+      "java_version": "Temurin 25.0.4.1",
+      "java_install": "toolchain/temurin-25",
+      "java_sha256": "00c847d804f4a78e9f04f2683faf14fed898535b177b7fc704486cb0284e9283",
+      "install_scope": "workspace-local binaries; GHIDRA_INSTALL_DIR and JAVA_HOME set for the user"
+    },
+    "ghidra_12_1_4_export": {
+      "evidence": "evidence/ghidra-12.1.4-browserhost-export.json",
+      "pseudocode": "native-pseudocode/ClickyBrowserHost-12.1.4/ClickyBrowserHost.exe.decompiled.c",
+      "function_index": "native-pseudocode/ClickyBrowserHost-12.1.4/ClickyBrowserHost.exe.functions.tsv",
+      "function_manager_count": 18040,
+      "indexed_rows": 17747,
+      "decompiled": 17205,
+      "failed": 4,
+      "skipped_external_or_thunk": 538,
+      "unaccounted_function_count": 293,
+      "confidence": "decompiler-generated pseudocode; not original or compilable source"
+    },
+    "reconstructed_project": "managed/ClickyBrowserHost",
+    "reconstructed_project_target": "net9.0, framework-dependent Windows apphost",
+    "reconstructed_build_output": "managed/HeyClicky/bin/Release/netcoreapp9.0/ClickyBrowserHost/ClickyBrowserHost.exe",
+    "reconstruction_basis": [
+      "managed bridge connection.json format and owner-only directory behavior",
+      "managed bridge loopback MCP tools browser_poll and browser_reply",
+      "copied extension hello, ready, command, result, and stop messages",
+      "read-only observation of two installed helper processes connected to the app's loopback listener"
+    ],
+    "protocol_assumptions": [
+      "native-message frames use a four-byte little-endian UTF-8 JSON length prefix",
+      "one generated session UUID is used for each helper process",
+      "the host sends MCP initialize and notifications/initialized before tool calls"
+    ],
+    "verification": {
+      "local_protocol_checks": {
+        "passed": 8,
+        "failed": 0
+      },
+      "app_output_eof_smoke": {
+        "result": "passed",
+        "exit_code": 0,
+        "stdout_bytes": 0
+      },
+      "live_chrome_with_reconstructed_host": "not tested",
+      "installed_binary_modified": false
+    },
+    "limitation": "The replacement's protocol matches available managed/extension contracts, but exact NativeAOT implementation semantics and live Chrome parity are not established."
+  },
+  "runtime_smoke_test": {
+    "executable": "managed/HeyClicky/bin/Release/netcoreapp9.0/HeyClicky.exe",
+    "arguments": [
+      "--demo-only"
+    ],
+    "data_directory": "verification/recovered-runtime-smoke",
+    "result": "failed_before_ui",
+    "exit_code": -1073741189,
+    "observed_exception": "Native APPCRASH in Microsoft.UI.Xaml.dll, exception 0xC000027B; Windows Error Reporting also captured 0x8007007E.",
+    "installed_app_modified": false,
+    "limitation": "After adding app-local Windows App Runtime files, installed PRI indexes, and native WinUI dependency DLLs, startup reaches core-service initialization but crashes before UI render. The original package-target/deployment graph is not recovered.",
+    "log": "verification/recovered-runtime-smoke/logs/HeyClicky-20261025-33632.log",
+    "wer_event": "Application Error 1000 and Windows Error Reporting 1001, 2026-10-25 10:24"
+  },
+  "installed_dependency_manifest": {
+    "path": "evidence/installed-dependencies.json",
+    "sha256": "4557F95A26A3CF10BF45E4755DA41F33E8C391DE1FB692C77A2786BA7D96DA25",
+    "packageCount": 51,
+    "windowsAppSdkPackages": 11,
+    "localWindowsAppSdkNugetPackageCachePresent": false,
+    "note": "Exact package refs are from installed HeyClicky.deps.json; original MSBuild targets are not present in this cache."
+  },
+  "matched_package_launch_test": {
+    "runtime_source": "temporary copy of installed HeyClicky 1.1.3 deployment payload",
+    "overlay": [
+      "HeyClicky.exe",
+      "HeyClicky.dll",
+      "HeyClicky.Agents.dll",
+      "HeyClicky.Contracts.dll",
+      "HeyClicky.Core.dll",
+      "HeyClicky.Drawing.dll",
+      "HeyClicky.Drawing3D.dll",
+      "HeyClicky.Platform.dll"
+    ],
+    "arguments": [
+      "--demo-only"
+    ],
+    "data_directory": "verification/recovered-runtime-smoke-package",
+    "process_id": 33684,
+    "result": "responsive UI window reached",
+    "window_title": "HeyClicky Notch",
+    "observed_ui": [
+      "tray tooltip reported signed out",
+      "intro window opened and re-centered",
+      "bundled intro reel preloaded",
+      "drawing engine warmed and canvas initialized"
+    ],
+    "limitation": "Startup later logged overlay thread did not respond; no task, browser, or auth interaction was exercised.",
+    "temporary_stage": "C:/Users/Pc/AppData/Local/Temp/HeyClicky-Recovered-Smoke-316a22bf5f2d48328024f59e27a1ab3f",
+    "temporary_stage_removed": true,
+    "installed_binary_unchanged": true,
+    "installed_app_process": {
+      "pid": 2520,
+      "path": "C:/Users/Pc/AppData/Local/HeyClickyApp/current/HeyClicky.exe",
+      "responding": true,
+      "window_title": "HeyClicky Agents"
+    },
+    "app_runtime_network_effect": "The staged app log recorded app-config fetched a new config; no source code was downloaded. Endpoint and response content were not inspected.",
+    "log": "verification/recovered-runtime-smoke-package/logs/HeyClicky-20261025-33684.log"
+  },
+  "focused_scheduler_method_comparison": {
+    "audit": "evidence/managed-structure-audit.json",
+    "comparison_evidence": "ev_01e971eff9b641651a674e53043e3834cb5187458409ce12358db2971efdd73f",
+    "installed_members_evidence": "ev_edd566309c0eaeeeff60333ee04e4edf14c6f959e93da0e11c09f680bd7ca745",
+    "rebuilt_members_evidence": "ev_1c023f14a756a02d5beffd3b39c2182c86909077cdeeb8ab5c73718e66d3ca51",
+    "methods": {
+      "Start": "Resolved call and field-access sequences and string-load count match; branch orientation and compiler-generated callback name differ.",
+      "UpdateDetails": "Resolved call and field-access sequences and string-load count match; compiler-generated closure names and branch/local lowering differ.",
+      "NoteTaskEnded": "Resolved call and field-access sequences and string-load count match; instruction count and compiler-generated local/branch layout differ."
+    },
+    "result": "source correspondence supported for these methods; semantic equivalence and full scheduler parity remain unproven",
+    "authority": "shipped-artifact static comparison",
+    "confidence": "derived"
+  },
+  "verification_pass_2026_10_25": {
+    "recovery_build": {
+      "command": "powershell -ExecutionPolicy Bypass -File .\\recovery\\HeyClicky-1.1.3\\Build-Recovery.ps1",
+      "result": "succeeded",
+      "errors": 0,
+      "warnings": 2192,
+      "note": "Release build after scheduler integration harness change; all recovered app outputs and 29 WinUI activation-context entries verified."
+    },
+    "browser_bridge_checks": {
+      "result": "passed",
+      "passed": 4,
+      "failed": 0
+    },
+    "routine_scheduler_checks": {
+      "result": "passed",
+      "passed": 5,
+      "failed": 0
+    },
+    "routine_scheduler_integration_log": "routine-scheduler-integration.log",
+    "source_recovery_json": "valid",
+    "desktop_ui_capture": "Not repeated: computer-use initialization failed because its kernel assets path is missing; a prior matched-package launch reached the HeyClicky Notch window and then logged an overlay-thread timeout."
+  },
+  "latest_reconstruction_verification": {
+    "date": "2026-10-25",
+    "clean_solution_build": {
+      "sdk": "9.0.319",
+      "result": "succeeded",
+      "errors": 0,
+      "warnings": 5692,
+      "script": "Build-Recovery.ps1",
+      "app_outputs_verified": true,
+      "browser_host_outputs_verified": true
+    },
+    "browser_bridge_checks": {
+      "passed": 4,
+      "failed": 0
+    },
+    "routine_scheduler_checks": {
+      "passed": 5,
+      "failed": 0
+    },
+    "browser_host_protocol_checks": {
+      "passed": 8,
+      "failed": 0
+    },
+    "source_recovery_json_valid": true,
+    "managed_artifact_inventory_tool": {
+      "result": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "target_assemblies_loaded_or_executed": false
+    }
+  },
+  "focused_browser_bridge_async_comparison": {
+    "audit": "evidence/managed-structure-audit.json",
+    "inventory_tool": "tools/ManagedArtifactInventory/Program.cs",
+    "installed_inventory": "evidence/browser-bridge-nested-types-installed.json",
+    "rebuilt_inventory": "evidence/browser-bridge-nested-types-rebuilt.json",
+    "installed_sha256": "7c53e313bc1d39c20ce8d60bb8d6edd6f988a3dd04c01f94626fcf5df5c957b3",
+    "rebuilt_sha256": "286ad12066e640e325d4c60fc06d578ef0e11edc615f811c4471e5c57febe44b",
+    "methods": {
+      "ConnectAsync.MoveNext": {
+        "il_bytes": [
+          1022,
+          1026
+        ],
+        "opcodes": [
+          359,
+          357
+        ],
+        "resolved_call_multiset_equal_after_token_and_generated_name_normalization": true,
+        "field_access_order_equal_after_generated_name_normalization": true,
+        "loaded_strings_exact": true,
+        "exception_region_kind_counts_equal": true,
+        "call_order_equal": false
+      },
+      "HandleHostAsync.MoveNext": {
+        "il_bytes": [
+          2398,
+          2413
+        ],
+        "opcodes": [
+          810,
+          807
+        ],
+        "resolved_call_multiset_equal_after_token_and_generated_name_normalization": true,
+        "field_access_order_equal_after_generated_name_normalization": true,
+        "loaded_strings_exact": true,
+        "exception_region_kind_counts_equal": true,
+        "call_order_equal": true
+      }
+    },
+    "result": "strong source correspondence for both async state-machine bodies; CIL lowering differences remain and semantic equivalence is not proven",
+    "authority": "shipped-artifact static comparison",
+    "confidence": "derived"
+  },
+  "rea_native_launcher_analysis": {
+    "date": "2026-10-25",
+    "artifact": "C:/Users/Pc/AppData/Local/HeyClickyApp/current/HeyClicky.exe",
+    "sha256": "0e5cb6eecff04f1b03d6985d30f268ae46eb7d778f7655734e278021491f37a1",
+    "format": "native x64 PE; no CLI/.NET metadata",
+    "rea_version": "6.5.0",
+    "provider": "Ghidra 12.1.4",
+    "image_base": "0x140000000",
+    "procedure_count": 579,
+    "defined_string_count": 523,
+    "evidence_file": "evidence/rea-installed-native-analysis.json",
+    "evidence_id": "ev_0377fd8539cc1c39eb0ed20cbca288c4c6be75daef43284d381dd80f10e64b20",
+    "provider_setup": "Existing recovered Ghidra and Temurin installs were used with process-local environment variables; no global Codex/REA configuration was modified.",
+    "limitation": "Static launcher analysis is not original source recovery and does not establish UI or application parity."
+  },
+  "overlay_host_comparison": {
+    "evidence_file": "evidence/overlay-host-comparison.json",
+    "installed_platform_sha256": "26c9e0680d6f15464e9c541e05834bc8da3e396da616476724e59e50d893e44d",
+    "rebuilt_platform_sha256": "bd48dabbacc4d47b0e4a2df73b97fcc4e93574a3ba51afcfe548299c80c40c24",
+    "comparison_evidence_id": "ev_31315c72cbc76b963cb03c9a92f7b4578f8491e3777218c1d273729362a3cd3f",
+    "create_graphics_method": {
+      "installed_il_bytes": 447,
+      "rebuilt_il_bytes": 546,
+      "opcode_counts_equal": false,
+      "resolved_calls_equal": false,
+      "difference": "Intentional hardware-failure check, warning, and WARP retry added after original hardware-only path failed on this recovered process."
+    },
+    "runtime_issue": "Hardware D3D11 creation remains unsupported for the recovered process, but the reconstructed overlay now falls back to WARP and reaches ready.",
+    "root_cause": "Recovered process gets a different Direct3D adapter result; source cause for the per-process difference remains unknown."
+  },
+  "overlay_warp_compatibility": {
+    "source_file": "managed/HeyClicky.Platform/HeyClicky/Platform/Overlay/OverlayHost.cs",
+    "verification_project": "verification/OverlayDeviceProbe/OverlayDeviceProbe.csproj",
+    "evidence_file": "evidence/overlay-device-probe.json",
+    "runtime_pid": 27892,
+    "runtime_window": "HeyClicky Notch",
+    "runtime_responding": true,
+    "overlay_ready": true,
+    "startup_log": "verification/recovered-live-data/logs/HeyClicky-20261025-27892.log",
+    "result": "passed",
+    "parity_note": "Compatibility adaptation only: installed 1.1.3 uses its original hardware-only overlay initialization; reconstructed source uses WARP only when hardware creation fails. Hardware parity is not established."
+  },
+  "verification_run_2026_10_25_overlay_fallback": {
+    "build": {
+      "script": "Build-Recovery.ps1",
+      "result": "succeeded",
+      "errors": 0,
+      "warnings": 0,
+      "winui_activation_files_verified": 29
+    },
+    "checks": {
+      "routine_scheduler": "5/5 passed",
+      "browser_host_protocol": "8/8 passed",
+      "browser_extension_scroll_and_fill": "4/4 passed",
+      "warp_direct2d_composition_probe": "passed: WARP device created; DirectComposition HRESULT 0x00000000"
+    },
+    "running_recovered_app": {
+      "pid": 27892,
+      "responding": true,
+      "window_title": "HeyClicky Notch",
+      "overlay_ready": true,
+      "log": "verification/recovered-live-data/logs/HeyClicky-20261025-27892.log"
+    },
+    "installed_app": {
+      "pid": 2520,
+      "responding": true,
+      "left_running": true
+    },
+    "scope_limitations": [
+      "The recovered app was launched from a copy of the installed deployment payload with rebuilt managed assemblies.",
+      "Pixel output and overlay mouse/cursor behavior were not visually verified; PrintWindow did not capture DirectComposition content.",
+      "No authenticated agent task or connected Chrome flow was run in this verification.",
+      "The standalone apphost still fails WinUI Window activation with 0xC06D007E."
+    ],
+    "temporary_gpu_preference": "Removed after testing; no GPU preference values were left behind."
+  }
+}

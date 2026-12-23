@@ -1,0 +1,165 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>HeyClicky</AssemblyName>
+    <OutputType>WinExe</OutputType>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net9.0-windows10.0.22621.0</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>13.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+    <SelfContained>true</SelfContained>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Content Include="..\..\reference-binaries\Microsoft.WindowsAppRuntime.dll" Link="Microsoft.WindowsAppRuntime.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\resources\Assets\**\*" Link="Assets\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\resources\BundledResources\**\*" Link="BundledResources\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\resources\BrowserSkillRuntime\**\*" Link="BrowserSkillRuntime\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\resources\OpenClickyBrowserExtension\**\*" Link="OpenClickyBrowserExtension\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\resources\WindowsAutomationRuntime\**\*" Link="WindowsAutomationRuntime\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.WindowsAppRuntime.pri" Link="Microsoft.WindowsAppRuntime.pri" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.WindowsAppRuntime.Bootstrap.dll" Link="Microsoft.WindowsAppRuntime.Bootstrap.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.WindowsAppRuntime.Bootstrap.Net.dll" Link="Microsoft.WindowsAppRuntime.Bootstrap.Net.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\HeyClicky.pri" Link="HeyClicky.pri" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\HeyClicky.Drawing.pri" Link="HeyClicky.Drawing.pri" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.UI.pri" Link="Microsoft.UI.pri" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.UI.Xaml.Controls.pri" Link="Microsoft.UI.Xaml.Controls.pri" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.Windows.Workloads.pri" Link="Microsoft.Windows.Workloads.pri" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\CoreMessagingXP.dll" Link="CoreMessagingXP.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\marshal.dll" Link="marshal.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.Internal.FrameworkUdk.dll" Link="Microsoft.Internal.FrameworkUdk.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.UI.Composition.OSSupport.dll" Link="Microsoft.UI.Composition.OSSupport.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.UI.Windowing.Core.dll" Link="Microsoft.UI.Windowing.Core.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.UI.Windowing.dll" Link="Microsoft.UI.Windowing.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.UI.Input.dll" Link="Microsoft.UI.Input.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.UI.dll" Link="Microsoft.UI.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.UI.Xaml.Controls.dll" Link="Microsoft.UI.Xaml.Controls.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.UI.Xaml.Internal.dll" Link="Microsoft.UI.Xaml.Internal.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.UI.Xaml.Phone.dll" Link="Microsoft.UI.Xaml.Phone.dll" CopyToOutputDirectory="PreserveNewest" />
+    <!-- These WinUI/Windows App SDK DLLs are named by app.manifest's WinRT activation-context file entries.
+         Without them, unpackaged startup can fail with 0x8007007E before App.xaml is loaded. -->
+    <Content Include="..\..\reference-binaries\dcompi.dll" Link="dcompi.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.Asg.SemanticIndex.AiFabric.Compatibility.dll" Link="Microsoft.Asg.SemanticIndex.AiFabric.Compatibility.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.Graphics.Display.dll" Link="Microsoft.Graphics.Display.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.Graphics.Imaging.dll" Link="Microsoft.Graphics.Imaging.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.UI.Designer.dll" Link="Microsoft.UI.Designer.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.Web.WebView2.Core.dll" Link="Microsoft.Web.WebView2.Core.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.Windows.AI.AICapabilities.dll" Link="Microsoft.Windows.AI.AICapabilities.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.Windows.AI.ContentSafety.dll" Link="Microsoft.Windows.AI.ContentSafety.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.Windows.AI.Imaging.dll" Link="Microsoft.Windows.AI.Imaging.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.Windows.AI.MachineLearning.dll" Link="Microsoft.Windows.AI.MachineLearning.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.Windows.AI.Search.Experimental.dll" Link="Microsoft.Windows.AI.Search.Experimental.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.Windows.AI.Text.dll" Link="Microsoft.Windows.AI.Text.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.Windows.AI.Video.dll" Link="Microsoft.Windows.AI.Video.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.Windows.ApplicationModel.Resources.dll" Link="Microsoft.Windows.ApplicationModel.Resources.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.Windows.Search.dll" Link="Microsoft.Windows.Search.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.Windows.Widgets.dll" Link="Microsoft.Windows.Widgets.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.Windows.Workloads.dll" Link="Microsoft.Windows.Workloads.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\SessionHandleIPCProxyStub.dll" Link="SessionHandleIPCProxyStub.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\WinUIEdit.dll" Link="WinUIEdit.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\wuceffectsi.dll" Link="wuceffectsi.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.ui.xaml.dll" Link="Microsoft.ui.xaml.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.ui.xaml.resources.19h1.dll" Link="Microsoft.ui.xaml.resources.19h1.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.ui.xaml.resources.common.dll" Link="Microsoft.ui.xaml.resources.common.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\DWriteCore.dll" Link="DWriteCore.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\reference-binaries\Microsoft.DirectManipulation.dll" Link="Microsoft.DirectManipulation.dll" CopyToOutputDirectory="PreserveNewest" />
+    <ProjectReference Include="../HeyClicky.Core/HeyClicky.Core.csproj" />
+    <ProjectReference Include="../HeyClicky.Contracts/HeyClicky.Contracts.csproj" />
+    <ProjectReference Include="../HeyClicky.Agents/HeyClicky.Agents.csproj" />
+    <ProjectReference Include="../HeyClicky.Drawing/HeyClicky.Drawing.csproj" />
+    <ProjectReference Include="../HeyClicky.Platform/HeyClicky.Platform.csproj" />
+    <ProjectReference Include="../HeyClicky.Drawing3D/HeyClicky.Drawing3D.csproj" />
+  </ItemGroup>
+  <Target Name="StageRecoveredClickyBrowserHost" AfterTargets="Build">
+    <MSBuild Projects="$(MSBuildThisFileDirectory)..\ClickyBrowserHost\ClickyBrowserHost.csproj" Targets="Build" Properties="Configuration=$(Configuration);RuntimeIdentifier=win-x64;SelfContained=true" />
+    <ItemGroup>
+      <_RecoveredClickyBrowserHost Include="$(MSBuildThisFileDirectory)..\ClickyBrowserHost\bin\$(Configuration)\net9.0\win-x64\**\*" />
+    </ItemGroup>
+    <MakeDir Directories="$(TargetDir)ClickyBrowserHost" />
+    <Copy SourceFiles="@(_RecoveredClickyBrowserHost)" DestinationFiles="@(_RecoveredClickyBrowserHost-&gt;'$(TargetDir)ClickyBrowserHost/%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" />
+  </Target>
+  <Target Name="StageFlaUiInputCoordinator" AfterTargets="Build">
+    <MSBuild Projects="$(MSBuildThisFileDirectory)..\FlaUiMcpProxy\FlaUiMcpProxy.csproj" Targets="Publish" Properties="Configuration=$(Configuration);RuntimeIdentifier=win-x64;SelfContained=true;PublishSingleFile=true;PublishDir=$(TargetDir)WindowsAutomationRuntime\" />
+  </Target>
+  <!-- Local recovery builds stage the tested Agent S venv beside the app. It uses the
+       Python 3.12 install on this recovery machine; other machines can set
+       HEYCLICKY_AGENT_S_PYTHON to their own installed runtime. -->
+  <Target Name="StageAgentSRuntime" AfterTargets="Build" Condition="Exists('$(MSBuildThisFileDirectory)..\..\verification\agent-s3-venv\Scripts\python.exe')">
+    <ItemGroup>
+      <_AgentSRuntimeFiles Include="$(MSBuildThisFileDirectory)..\..\verification\agent-s3-venv\**\*" Exclude="$(MSBuildThisFileDirectory)..\..\verification\agent-s3-venv\**\__pycache__\**\*" />
+    </ItemGroup>
+    <MakeDir Directories="$(TargetDir)AgentSRuntime" />
+    <Copy SourceFiles="@(_AgentSRuntimeFiles)" DestinationFiles="@(_AgentSRuntimeFiles-&gt;'$(TargetDir)AgentSRuntime/%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" />
+  </Target>
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+    <PackageReference Include="Microsoft.ClearScript.Core" Version="7.5.1.1" />
+    <PackageReference Include="Microsoft.ClearScript.V8" Version="7.5.1.1" />
+    <PackageReference Include="Microsoft.ClearScript.V8.ICUData" Version="7.5.1.1" />
+    <PackageReference Include="Microsoft.ClearScript.V8.Native.win-arm64" Version="7.5.1.1" />
+    <PackageReference Include="Microsoft.ClearScript.V8.Native.win-x64" Version="7.5.1.1" />
+    <PackageReference Include="Microsoft.Graphics.Win2D" Version="1.4.0" />
+    <PackageReference Include="Microsoft.NETCore.Platforms" Version="5.0.0" />
+    <PackageReference Include="Microsoft.NETCore.Targets" Version="1.1.3" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3719.77" />
+    <PackageReference Include="Microsoft.Win32.Registry" Version="5.0.0" />
+    <PackageReference Include="Microsoft.Windows.AI.MachineLearning" Version="2.1.74" />
+    <PackageReference Include="Microsoft.Windows.CsWin32" Version="0.3.363" />
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.28000.2705" />
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools.MSIX" Version="1.7.251221100" />
+    <PackageReference Include="Microsoft.Windows.SDK.Win32Docs" Version="0.1.42-alpha" />
+    <PackageReference Include="Microsoft.Windows.SDK.Win32Metadata" Version="71.0.30-preview" />
+    <PackageReference Include="Microsoft.Windows.WDK.Win32Metadata" Version="0.13.25-experimental" />
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.5.1" />
+    <PackageReference Include="Microsoft.WindowsAppSDK.AI" Version="2.5.5" />
+    <PackageReference Include="Microsoft.WindowsAppSDK.Base" Version="2.0.4" />
+    <PackageReference Include="Microsoft.WindowsAppSDK.DWrite" Version="2.1.0" />
+    <PackageReference Include="Microsoft.WindowsAppSDK.Foundation" Version="2.3.12" />
+    <PackageReference Include="Microsoft.WindowsAppSDK.InteractiveExperiences" Version="2.1.9" />
+    <PackageReference Include="Microsoft.WindowsAppSDK.ML" Version="2.1.94" />
+    <PackageReference Include="Microsoft.WindowsAppSDK.Runtime" Version="2.5.1" />
+    <PackageReference Include="Microsoft.WindowsAppSDK.Search" Version="2.5.5" />
+    <PackageReference Include="Microsoft.WindowsAppSDK.Widgets" Version="2.0.5" />
+    <PackageReference Include="Microsoft.WindowsAppSDK.WinUI" Version="2.3.9" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="Sentry" Version="6.11.1" />
+    <PackageReference Include="SharpGen.Runtime" Version="2.4.2-beta" />
+    <PackageReference Include="SharpGen.Runtime.COM" Version="2.4.2-beta" />
+    <PackageReference Include="System.Numerics.Tensors" Version="9.0.0" />
+    <PackageReference Include="System.Runtime" Version="4.3.1" />
+    <PackageReference Include="System.Security.AccessControl" Version="5.0.0" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="9.0.0" />
+    <PackageReference Include="System.Security.Principal.Windows" Version="5.0.0" />
+    <PackageReference Include="System.Text.Json" Version="9.0.1" />
+    <PackageReference Include="System.Text.RegularExpressions" Version="4.3.1" />
+    <PackageReference Include="Velopack" Version="1.2.158" />
+    <PackageReference Include="Vortice.D3DCompiler" Version="3.8.3" />
+    <PackageReference Include="Vortice.Direct2D1" Version="3.8.3" />
+    <PackageReference Include="Vortice.Direct3D11" Version="3.8.3" />
+    <PackageReference Include="Vortice.DirectComposition" Version="3.8.3" />
+    <PackageReference Include="Vortice.DirectX" Version="3.8.3" />
+    <PackageReference Include="Vortice.DXGI" Version="3.8.3" />
+    <PackageReference Include="Vortice.Mathematics" Version="2.1.1" />
+    <PackageReference Include="Vortice.XAudio2" Version="3.8.3" />
+    <Reference Include="Microsoft.Web.WebView2.Core.Projection">
+      <HintPath>..\..\reference-binaries\Microsoft.Web.WebView2.Core.Projection.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="WinRT\HeyClickyGenericHelpers\**\*.cs" />
+    <!-- These decompiled generated files are reproduced by the exact package graph. -->
+    <Compile Remove="Sentry\Generated\BuildPropertyInitializer.cs" />
+    <Compile Remove="Microsoft\Windows\ApplicationModel\WindowsAppRuntime\Common\AutoInitialize.cs" />
+    <Compile Remove="Microsoft\Windows\Foundation\UndockedRegFreeWinRTCS\AutoInitialize.cs" />
+    <Compile Remove="Microsoft\Windows\Foundation\UndockedRegFreeWinRTCS\NativeMethods.cs" />
+  </ItemGroup>
+</Project>

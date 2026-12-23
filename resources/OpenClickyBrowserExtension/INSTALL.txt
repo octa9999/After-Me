@@ -1,0 +1,17 @@
+Open Clicky Browser Extension
+
+1. Open Chrome or Brave in the profile you want to connect.
+2. Open chrome://extensions in Chrome or brave://extensions in Brave.
+3. Turn on Developer mode.
+4. Select Load unpacked, then select the Open Clicky Browser Extension
+   folder on your Desktop. This folder contains manifest.json.
+5. Keep Open Clicky running while you use browser tasks. Open the extension
+   popup to check the connection. "Connected · Unpaired" is usable for
+   browser tasks, and local pairing is optional.
+
+If you use both browsers, load the same folder in each desired profile.
+In Open Clicky Settings > Integrations, give each profile an alias such as
+Chrome or Brave. You can also choose a preferred profile for browser tasks.
+
+After an Open Clicky update, use Reload on the browser's extensions page to
+pick up the refreshed extension files.
